@@ -1,0 +1,6 @@
+=== <COM_PORT> capture start 2026-12-13T23:30:28.6601551+08:00 115200 8N1 ===
+=== P8 FASHION CNN RECOG (rv_cnn @50MHz via <COM_PORT>) ===
+net: conv1(1->8,3x3) relu pool2 conv2(8->16,3x3) relu pool2 fc(784->10)
+weights loaded: WT_CNT=9200/9200
+READY: frame=EB 90 CMD STAT LENLO LENHI PAYLOAD CKS @115200 8N1 stop-and-wait
+=== <COM_PORT> capture end 2026-12-13T23:30:41.9017458+08:00 ===

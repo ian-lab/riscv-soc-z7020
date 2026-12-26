@@ -1,0 +1,4 @@
+# kernel_demo 附加源文件（相对仓库根目录）
+sw/kernel/context.S
+sw/kernel/kernel.c
+sw/kernel/shell.c

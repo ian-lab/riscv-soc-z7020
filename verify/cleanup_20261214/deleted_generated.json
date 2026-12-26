@@ -1,0 +1,212 @@
+[
+  {
+    "path": "sim/build/simv_soc",
+    "files": 1,
+    "bytes": 1976600
+  },
+  {
+    "path": "sim/build/ucli.key",
+    "files": 1,
+    "bytes": 0
+  },
+  {
+    "path": "sim/build/simv_core",
+    "files": 1,
+    "bytes": 1955440
+  },
+  {
+    "path": "sim/build/simv_cnn",
+    "files": 1,
+    "bytes": 1955432
+  },
+  {
+    "path": "sim/build/simv_dma.daidir",
+    "files": 58,
+    "bytes": 1078982
+  },
+  {
+    "path": "sim/build/simv_core.daidir",
+    "files": 55,
+    "bytes": 817307
+  },
+  {
+    "path": "sim/build/simv_cnn_fashion",
+    "files": 1,
+    "bytes": 1955472
+  },
+  {
+    "path": "sim/build/simv_ddr",
+    "files": 1,
+    "bytes": 1955432
+  },
+  {
+    "path": "sim/build/simv_irqagg.daidir",
+    "files": 56,
+    "bytes": 610242
+  },
+  {
+    "path": "sim/build/simv_dma",
+    "files": 1,
+    "bytes": 1970768
+  },
+  {
+    "path": "sim/build/simv_mb",
+    "files": 1,
+    "bytes": 1965472
+  },
+  {
+    "path": "sim/build/simv_ddr.daidir",
+    "files": 55,
+    "bytes": 482465
+  },
+  {
+    "path": "sim/build/simv_cnn.daidir",
+    "files": 56,
+    "bytes": 712400
+  },
+  {
+    "path": "sim/build/simv_cnn_fashion.daidir",
+    "files": 56,
+    "bytes": 712888
+  },
+  {
+    "path": "sim/build/simv_soc.daidir",
+    "files": 58,
+    "bytes": 2384107
+  },
+  {
+    "path": "sim/build/csrc",
+    "files": 108,
+    "bytes": 3944009
+  },
+  {
+    "path": "sim/build/simv_irqagg",
+    "files": 1,
+    "bytes": 1960472
+  },
+  {
+    "path": "sim/build/simv_mb.daidir",
+    "files": 57,
+    "bytes": 720756
+  },
+  {
+    "path": "out/irq_demo.bin",
+    "files": 1,
+    "bytes": 12552
+  },
+  {
+    "path": "out/cnn_hw_demo.bin",
+    "files": 1,
+    "bytes": 32044
+  },
+  {
+    "path": "out/test_axierr.bin",
+    "files": 1,
+    "bytes": 132
+  },
+  {
+    "path": "out/test_basic.bin",
+    "files": 1,
+    "bytes": 1108
+  },
+  {
+    "path": "out/test_periph.bin",
+    "files": 1,
+    "bytes": 356
+  },
+  {
+    "path": "out/cnn_uart_recog.bin",
+    "files": 1,
+    "bytes": 28680
+  },
+  {
+    "path": "out/cnn_infer.bin",
+    "files": 1,
+    "bytes": 30492
+  },
+  {
+    "path": "out/hello.bin",
+    "files": 1,
+    "bytes": 10048
+  },
+  {
+    "path": "out/cnn_infer.elf",
+    "files": 1,
+    "bytes": 62544
+  },
+  {
+    "path": "out/test_periph.elf",
+    "files": 1,
+    "bytes": 6852
+  },
+  {
+    "path": "out/test_basic.elf",
+    "files": 1,
+    "bytes": 8240
+  },
+  {
+    "path": "out/test_axierr.elf",
+    "files": 1,
+    "bytes": 6000
+  },
+  {
+    "path": "out/irq_demo.elf",
+    "files": 1,
+    "bytes": 51520
+  },
+  {
+    "path": "out/cnn_hw_demo.elf",
+    "files": 1,
+    "bytes": 60932
+  },
+  {
+    "path": "out/cnn_uart_recog.elf",
+    "files": 1,
+    "bytes": 68396
+  },
+  {
+    "path": "out/hello.elf",
+    "files": 1,
+    "bytes": 34244
+  },
+  {
+    "path": "out/hello.dump",
+    "files": 1,
+    "bytes": 106058
+  },
+  {
+    "path": "out/test_periph.dump",
+    "files": 1,
+    "bytes": 3560
+  },
+  {
+    "path": "out/cnn_uart_recog.dump",
+    "files": 1,
+    "bytes": 122419
+  },
+  {
+    "path": "out/irq_demo.dump",
+    "files": 1,
+    "bytes": 133873
+  },
+  {
+    "path": "out/cnn_hw_demo.dump",
+    "files": 1,
+    "bytes": 149322
+  },
+  {
+    "path": "out/test_basic.dump",
+    "files": 1,
+    "bytes": 10404
+  },
+  {
+    "path": "out/cnn_infer.dump",
+    "files": 1,
+    "bytes": 141335
+  },
+  {
+    "path": "out/test_axierr.dump",
+    "files": 1,
+    "bytes": 1300
+  }
+]

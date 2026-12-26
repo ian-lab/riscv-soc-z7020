@@ -1,0 +1,4 @@
+# kernel_board 附加源文件（相对仓库根目录）
+# 不含 shell.c：板卡版不用交互式命令行，避免 UART 轮询与 CLINT 的 AXI 竞争
+sw/kernel/context.S
+sw/kernel/kernel.c

@@ -1,0 +1,24 @@
+=== <COM_PORT> capture start 2026-12-13T21:03:12.2764965+08:00 115200 8N1 ===
+=== P6 HW CNN DEMO (rv_cnn @50MHz) ===
+net: conv1(1->8,3x3) relu pool2 conv2(8->16,3x3) relu pool2 fc(784->10)
+sw shifts: input=8 sw1=6 sw2=7 sw3=7 sa1=5 sa2=3 sa3=3
+hw budget: 332446 cycles/image (~6.6 ms), SW baseline 4706769 cycles/image
+weights loaded: WT_CNT=9200/9200
+case  0: label=7 pred=7 OK dev<=1 cyc=332446 hw=-31 -33 -12 10 -53 -23 -107 47 -23 -5 
+case  1: label=2 pred=2 OK dev<=1 cyc=332446 hw=-24 5 24 -29 -79 -21 -10 -58 -23 -88 
+case  2: label=1 pred=1 OK dev<=0 cyc=332446 hw=-35 20 -11 -25 -9 -33 -21 -10 -19 -38 
+case  3: label=0 pred=0 OK dev<=1 cyc=332446 hw=24 -66 -15 -44 -65 -23 -22 -26 -38 -25 
+case  4: label=4 pred=4 OK dev<=1 cyc=332446 hw=-31 -20 -21 -38 29 -54 -28 -13 -23 3 
+case  5: label=1 pred=1 OK dev<=1 cyc=332446 hw=-40 25 -15 -28 -9 -44 -33 -3 -21 -36 
+case  6: label=4 pred=4 OK dev<=1 cyc=332446 hw=-59 -8 -33 -42 21 -25 -54 -11 -1 -5 
+case  7: label=9 pred=9 OK dev<=1 cyc=332446 hw=-66 -31 -24 -22 -8 -11 -49 -30 -8 15 
+case  8: label=5 pred=5 OK dev<=1 cyc=332446 hw=-37 -72 -34 -52 -56 32 18 -68 -3 -35 
+case  9: label=9 pred=9 OK dev<=1 cyc=332446 hw=-43 -65 -34 -23 -18 -41 -77 -2 -5 16 
+----
+argmax+tolerance(dev<=1): 10/10 pass, bad=0
+determinism: CYCLES equal across images: YES (332446, tb budget 332446)
+end-to-end wall: 771592 ticks/image (incl. weight load + poll)
+speedup: 14.15x engine-only, 6.10x end-to-end
+RUN_PASS
+CNN_HW_DONE
+=== <COM_PORT> capture end 2026-12-13T21:03:30.4538981+08:00 ===

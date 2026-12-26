@@ -1,0 +1,22 @@
+# Build and simulation outputs
+sim/build/
+sim/build_ddr/
+fpga/proj/
+sw/build/
+.Xil/
+
+# Local-only reference inputs and bitstreams
+docs/ref/
+out/*.bit
+
+# Tool journals and waveforms
+vivado*.jou
+vivado*.log
+*.vcd
+*.fsdb
+*.wlf
+
+# Python caches and OS metadata
+__pycache__/
+*.py[cod]
+.DS_Store

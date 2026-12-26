@@ -1,0 +1,52 @@
+mkdir -p $HOME/projects/riscv-soc-z7020/sim/build
+cd $HOME/projects/riscv-soc-z7020/sim/build && vcs -full64 -sverilog -timescale=1ns/1ps +v2k -q +incdir+$HOME/projects/riscv-soc-z7020/rtl/core -debug_access+all +define+FASHION_MODEL $HOME/projects/riscv-soc-z7020/rtl/accel/rv_cnn.v \
+             $HOME/projects/riscv-soc-z7020/tb/accel/tb_cnn.v \
+             -o simv_cnn_fashion -l compile_cnn_fashion.log
+
+1 module and 0 UDP read.
+make[1]: Entering directory '$HOME/projects/riscv-soc-z7020/sim/build/csrc'
+make[1]: Leaving directory '$HOME/projects/riscv-soc-z7020/sim/build/csrc'
+make[1]: Entering directory '$HOME/projects/riscv-soc-z7020/sim/build/csrc'
+../simv_cnn_fashion up to date
+make[1]: Leaving directory '$HOME/projects/riscv-soc-z7020/sim/build/csrc'
+mkdir -p $HOME/projects/riscv-soc-z7020/sim/build/golden
+cp -f $HOME/projects/riscv-soc-z7020/tb/accel/golden_fashion/*.hex $HOME/projects/riscv-soc-z7020/sim/build/golden/
+cd $HOME/projects/riscv-soc-z7020/sim/build && ./simv_cnn_fashion -l run_cnn_fashion.log -no_save -suppress=ASLR_DETECTED_INFO | tee run_cnn_fashion.out
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version V-2023.12-SP2_Full64; Runtime version V-2023.12-SP2_Full64;  Dec 14 23:16 2026
+[CNN_TB] T1 reset regs done
+[CNN_TB] T2 errors done
+[CNN_TB] T3 img0 cycles=332446
+[CNN_TB] img0 logits BIT-EXACT (10/10)
+[CNN_TB] img0 logits BIT-EXACT (10/10)
+[CNN_TB] T3 done
+[CNN_TB] T4 img1 cycles=332446
+[CNN_TB] img1 logits BIT-EXACT (10/10)
+[CNN_TB] T4 img2 cycles=332446
+[CNN_TB] img2 logits BIT-EXACT (10/10)
+[CNN_TB] T4 img3 cycles=332446
+[CNN_TB] img3 logits BIT-EXACT (10/10)
+[CNN_TB] T4 img4 cycles=332446
+[CNN_TB] img4 logits BIT-EXACT (10/10)
+[CNN_TB] T4 img5 cycles=332446
+[CNN_TB] img5 logits BIT-EXACT (10/10)
+[CNN_TB] T4 img6 cycles=332446
+[CNN_TB] img6 logits BIT-EXACT (10/10)
+[CNN_TB] T4 img7 cycles=332446
+[CNN_TB] img7 logits BIT-EXACT (10/10)
+[CNN_TB] T4 img8 cycles=332446
+[CNN_TB] img8 logits BIT-EXACT (10/10)
+[CNN_TB] T4 img9 cycles=332446
+[CNN_TB] img9 logits BIT-EXACT (10/10)
+[CNN_TB] T4 done
+[CNN_TB] img0 logits BIT-EXACT (10/10)
+[CNN_TB] T5 recovery done, cycles=332446
+[CNN_TB] T6 peek done
+[CNN_TB] RESULT: PASS (cycles=4728600)
+$finish called from file "$HOME/projects/riscv-soc-z7020/tb/accel/tb_cnn.v", line 420.
+$finish at simulation time          94572000000
+           V C S   S i m u l a t i o n   R e p o r t
+Time: 94572000000 ps
+CPU Time:      3.700 seconds;       Data structure size:   0.1Mb
+Mon Dec 14 23:16:30 2026

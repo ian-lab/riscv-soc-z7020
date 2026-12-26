@@ -1,0 +1,9 @@
+# B3 coexistence build manifest (app name: mb_coremark).
+# Full CoreMark source set + the mailbox pre-gate translation unit.
+sw/coremark/core_main.c
+sw/coremark/core_list_join.c
+sw/coremark/core_matrix.c
+sw/coremark/core_state.c
+sw/coremark/core_util.c
+sw/coremark/core_portme.c
+sw/apps/mb_coremark_gate.c

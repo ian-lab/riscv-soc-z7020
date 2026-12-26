@@ -1,0 +1,40 @@
+mkdir -p $HOME/projects/riscv-soc-z7020/sim/build
+cd $HOME/projects/riscv-soc-z7020/sim/build && vcs -full64 -sverilog -timescale=1ns/1ps +v2k -q +incdir+$HOME/projects/riscv-soc-z7020/rtl/core -debug_access+all $HOME/projects/riscv-soc-z7020/rtl/bus/rv_ddr_arb.v \
+             $HOME/projects/riscv-soc-z7020/rtl/bus/rv_dma.v $HOME/projects/riscv-soc-z7020/rtl/bus/rv_bram_port_mux.v \
+             $HOME/projects/riscv-soc-z7020/rtl/bus/rv_ddr_slv.v $HOME/projects/riscv-soc-z7020/rtl/bus/rv_axi_lite_bram_slv.v \
+             $HOME/projects/riscv-soc-z7020/tb/bus/tb_dma.v \
+             -o simv_dma -l compile_dma.log
+
+Warning-[TFIPC] Too few instance port connections
+$HOME/projects/riscv-soc-z7020/tb/bus/tb_dma.v, 203
+tb_dma, "rv_dma #(.DDR_EN(1), .RD_CAP(4), .WR_CAP(2)) u_dma( .clk (clk),  .rst_n (rst_n),  .reg_req (w_regreq),  .reg_we (w_regwe),  .reg_off (w_regoft),  .reg_wdata (w_regwd),  .reg_be (w_regbe),  .reg_rdata (w_dmard),  .d_awaddr (w_d_awaddr),  .d_awvalid (w_d_awvalid),  .d_awready (w_d_awready),  .d_wdata (w_d_wdata),  .d_wstrb (w_d_wstrb),  .d_wvalid (w_d_wvalid),  .d_wready (w_d_wready),  .d_bresp (w_d_bresp),  .d_bvalid (w_d_bvalid),  .d_bready (w_d_bready),  .d_araddr (w_d_araddr),  .d_arvalid (w_d_arvalid),  .d_arready (w_d_arready),  .d_rdata (w_d_rdata),  .d_rresp (w_d_rresp),  .d_rvalid (w_d_rvalid),  .d_rready (w_d_rready),  .b_addr (w_db_addr),  .b_req (w_db_req),  .b_we (w_db_we),  .b_wdata (w_db_wdata),  .b_launch (w_db_launch),  .b_rvalid (w_db_rv ... "
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected
+  ports.
+
+
+6 modules and 0 UDP read.
+make[1]: Entering directory '$HOME/projects/riscv-soc-z7020/sim/build/csrc'
+make[1]: Leaving directory '$HOME/projects/riscv-soc-z7020/sim/build/csrc'
+make[1]: Entering directory '$HOME/projects/riscv-soc-z7020/sim/build/csrc'
+../simv_dma up to date
+make[1]: Leaving directory '$HOME/projects/riscv-soc-z7020/sim/build/csrc'
+cd $HOME/projects/riscv-soc-z7020/sim/build && ./simv_dma -l run_dma.log -no_save -suppress=ASLR_DETECTED_INFO | tee run_dma.out
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version V-2023.12-SP2_Full64; Runtime version V-2023.12-SP2_Full64;  Dec 14 23:16 2026
+[DMA_TB] === P5 DMA unit test start ===
+[DMA_TB] --- T1 reset values / error codes / busy config-ignore ---
+[DMA_TB] --- T2 DDR->BRAM 4KB ---
+[DMA_TB] --- T3 BRAM->DDR 4KB ---
+[DMA_TB] --- T4 DDR->DDR 8KB ---
+[DMA_TB] --- T5 concurrency 16KB DMA || CPU mixed traffic ---
+[DMA_TB] --- T6 reset midway (48KB DDR->DDR) ---
+[DMA_TB] --- T7 back-to-back + error recovery ---
+[DMA_TB] RESULT: PASS (cycles=114900)
+$finish called from file "$HOME/projects/riscv-soc-z7020/tb/bus/tb_dma.v", line 971.
+$finish at simulation time           2298001000
+           V C S   S i m u l a t i o n   R e p o r t
+Time: 2298001000 ps
+CPU Time:      0.280 seconds;       Data structure size:   0.1Mb
+Mon Dec 14 23:16:06 2026

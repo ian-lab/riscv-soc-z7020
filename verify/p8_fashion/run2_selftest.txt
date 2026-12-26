@@ -1,0 +1,14 @@
+PORT_OPEN <COM_PORT> @115200
+T0: pred=9 expect=9 OK cyc=332446
+T1: pred=2 expect=2 OK cyc=332446
+T2: pred=1 expect=1 OK cyc=332446
+T3: pred=1 expect=1 OK cyc=332446
+T4: pred=1 expect=1 OK cyc=332446
+T5: pred=4 expect=4 OK cyc=332446
+T6: pred=6 expect=6 OK cyc=332446
+T7: pred=5 expect=5 OK cyc=332446
+T8: pred=7 expect=7 OK cyc=332446
+T9: pred=4 expect=4 OK cyc=332446
+SELFTEST_SUMMARY 10/10
+SELFTEST_PASS
+

@@ -1,0 +1,9 @@
+core                       ==== RESULT: PASS ====
+soc test_basic             ==== SOC RESULT: PASS  (cycles=600) ==== [mst] AXI4-Lite 统计：写 6 笔，读 7 笔
+soc test_axierr            ==== SOC RESULT: PASS  (cycles=55) ==== [mst] AXI4-Lite 统计：写 3 笔，读 2 笔
+soc test_periph            ==== SOC RESULT: PASS  (cycles=34998) ==== [mst] AXI4-Lite 统计：写 19 笔，读 2481 笔
+soc hello (C)              ==== SOC RESULT: PASS  (cycles=838964) ==== [mst] AXI4-Lite 统计：写 654 笔，读 59227 笔
+gp0 mailbox (mb)           ==== MB_TB RESULT: PASS (cycles=482) ==== [MB_S] AXI4-Lite 统计：写 19 笔，读 32 笔 [MB_G] AXI4-Lite 统计：写 20 笔，读 29 笔
+ddr path (ddrpath)         ==== DDR_TB RESULT: PASS (cycles=52) ====
+irq agg unit (irqagg)      [IRQAGG_TB] RESULT: PASS (cycles=286) [IRQAGG] AXI4-Lite 统计：写 21 笔，读 26 笔
+soc irq_demo (P9)          ==== SOC RESULT: PASS  (cycles=942249) ==== [mst] AXI4-Lite 统计：写 902 笔，读 67649 笔

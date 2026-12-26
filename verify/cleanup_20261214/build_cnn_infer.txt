@@ -1,0 +1,5 @@
+$HOME/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/bin/ld: warning: $HOME/projects/riscv-soc-z7020/out/cnn_infer.elf has a LOAD segment with RWX permissions
+words=16384 (pad=16384) -> $HOME/projects/riscv-soc-z7020/out/cnn_infer.hex
+[sw] cnn_infer:
+   text	   data	    bss	    dec	    hex	filename
+  30492	      0	  14744	  45236	   b0b4	$HOME/projects/riscv-soc-z7020/out/cnn_infer.elf

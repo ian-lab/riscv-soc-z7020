@@ -1,0 +1,4 @@
+Protected assets unchanged: 31
+Workspace actions: 7
+Hard-deleted bytes: 0 (empty cache/stop flags only)
+P9 staging and patches archived, not destroyed.

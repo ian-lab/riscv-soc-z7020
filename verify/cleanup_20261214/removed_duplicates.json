@@ -1,0 +1,22 @@
+[
+  {
+    "path": "sw/lib/cnn_weights.h",
+    "bytes": 39550,
+    "sha256": "f53cc7cc0d79d06b4d1f780a5d19ac8bc7292f765479754c3b3a89422e34e036"
+  },
+  {
+    "path": "sw/lib/cnn_weights_f.h",
+    "bytes": 39295,
+    "sha256": "96959abe58e76d0223b93411d374792a0ed5e6eae7ad64444a98d06f480172da"
+  },
+  {
+    "path": "sw/lib/cnn_test.h",
+    "bytes": 26820,
+    "sha256": "23e7b03853ebaf5659f52f4895ef6d63073aa038c8fd4fc9b96b06ccb73f5345"
+  },
+  {
+    "path": "sw/lib/cnn_test_f.h",
+    "bytes": 29839,
+    "sha256": "5950ec22d355e61192bdcdc2d58404260a7f0836e6d3ba9fee11857791caf7a3"
+  }
+]

@@ -1,0 +1,7 @@
+# CoreMark 应用源清单（相对仓库根目录）
+sw/coremark/core_main.c
+sw/coremark/core_list_join.c
+sw/coremark/core_matrix.c
+sw/coremark/core_state.c
+sw/coremark/core_util.c
+sw/coremark/core_portme.c

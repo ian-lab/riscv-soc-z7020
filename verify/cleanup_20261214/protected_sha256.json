@@ -1,0 +1,21 @@
+{
+  "sw/apps/cnn_test.h": "23e7b03853ebaf5659f52f4895ef6d63073aa038c8fd4fc9b96b06ccb73f5345",
+  "sw/apps/cnn_test_f.h": "5950ec22d355e61192bdcdc2d58404260a7f0836e6d3ba9fee11857791caf7a3",
+  "sw/apps/cnn_weights_f.h": "96959abe58e76d0223b93411d374792a0ed5e6eae7ad64444a98d06f480172da",
+  "sw/apps/cnn_weights.h": "f53cc7cc0d79d06b4d1f780a5d19ac8bc7292f765479754c3b3a89422e34e036",
+  "tb/accel/golden/golden_logits.hex": "f2b4b4164460f63ceb14c56eb95cffc5caa934d079bbcc24958a2e28c5f4f7d1",
+  "tb/accel/golden/weights_blob.hex": "b27e4926d47c63e75a0cf550112a2528b5b803aa7e5d25f46473095025bb3685",
+  "tb/accel/golden/test_px.hex": "0c635b4d3cc792ce94269cecbd1df8ba62dabd4fcb0c486b01d45c219d30ef20",
+  "tb/accel/golden_fashion/golden_logits.hex": "f8902acfe77066dc57b6eb5cfa04bafc4a252601517ca3903a09be9f80a359ec",
+  "tb/accel/golden_fashion/weights_blob.hex": "ac7b1a9bd6876a0fd5e02611a29b7969b726502cef08a7f91fd63c6842650651",
+  "tb/accel/golden_fashion/test_px.hex": "bfea3d09c1761ce87fda86b100ada5eb746cfce7c61b92c65781d4c1110c7637",
+  "out/test_basic.hex": "6f0bf57beb8422f25331321764c9156abd81244bf61ce7ec2310da84f1acca49",
+  "out/irq_demo.hex": "7e698a42993647d741fb514de4644b73ee760da117273e7b2f9754d6efc6137d",
+  "out/cnn_infer.hex": "ec0b3b25d13ed6d04eeeb11cf88c1af17d17bb94af61dc7a8d313adb1f360979",
+  "out/hello.hex": "dbd66282333a5af9ad16d2886672bb8c8cefb6e8dd6ec14d3cb82c60305f64dd",
+  "out/irq_demo_brd.hex": "192c9fdb7e9a341f1a5c35346e2fdd594fb74df4b636f1ade740678750a5ea78",
+  "out/cnn_hw_demo.hex": "feeb6e0e401b23f9cfaa46685125d8f87a1cdff5cbba325bc03117138648e4e1",
+  "out/test_periph.hex": "f77338d0d43a82d7242f97b98f4d8bd75ab3cebaac17caec33db7f08ef2235d6",
+  "out/test_axierr.hex": "ffae7affecf6caa7bcfb00c8b8cf2bae1021002636fa28e286bb3b3effb7092e",
+  "out/cnn_uart_recog.hex": "6fb07b3ad7dff971ec97211082d6137388b39cab2e3542ca2f6a3037732a4e2a"
+}

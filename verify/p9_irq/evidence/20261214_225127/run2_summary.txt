@@ -1,0 +1,14 @@
+=== <COM_PORT> capture start 2026-12-14T22:51:46.4687389+08:00 115200 8N1 ===
+
+=== P9 IRQ demo ===
+build: Dec 14 2026 21:51:03
+IRQ_DEMO:MAGIC_OK
+KT1 F c=4b n=1
+T2a F cyc=389 b=256
+T2b P cyc=389 ok
+T3a F c=6
+T3b F c=1 brd
+T4 F st=2
+T5 SKIP nokey
+SUM t1=F t2=F t3=6/1 t4=F t5=S
+IRQ_DEMO:PASS_ALL

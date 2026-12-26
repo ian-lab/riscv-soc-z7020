@@ -1,0 +1,8 @@
+"Action","Path","Destination","Bytes"
+"delete_empty_cache",".Xil","","0"
+"delete_zero_stop","evidence\p9_irq_20261214_224844\run1_com5.log.stop","","0"
+"delete_zero_stop","evidence\p9_irq_20261214_224844\run2_com5.log.stop","","0"
+"delete_zero_stop","evidence\p9_irq_20261214_225127\run1_com5.log.stop","","0"
+"delete_zero_stop","evidence\p9_irq_20261214_225127\run2_com5.log.stop","","0"
+"archive",".workbuddy\p9_staging","_archive\cleanup_20261214_p9\p9_staging","158402"
+"archive","patches","_archive\cleanup_20261214_p9\patches","13609"
